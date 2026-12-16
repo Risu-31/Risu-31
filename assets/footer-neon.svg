@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 110" width="920" height="110" role="img" aria-label="Adrián Perugini Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0718"/>
+      <stop offset="50%" stop-color="#130C26"/>
+      <stop offset="100%" stop-color="#081514"/>
+    </linearGradient>
+    <linearGradient id="wavePurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#39FF14" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1.5" y="1.5" width="917" height="107" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .quote {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      fill: #E2E8F0;
+      letter-spacing: 0.3px;
+    }
+    .meta {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      fill: #39FF14;
+      letter-spacing: 0.8px;
+    }
+  </style>
+
+  <g clip-path="url(#footClip)">
+    <rect x="1.5" y="1.5" width="917" height="107" rx="14" fill="url(#footBg)"/>
+
+    <!-- Animated Flowing Neon Waves -->
+    <path fill="url(#wavePurple)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="
+          M 0 74 Q 230 52 460 74 T 920 74 L 920 110 L 0 110 Z;
+          M 0 74 Q 230 94 460 74 T 920 74 L 920 110 L 0 110 Z;
+          M 0 74 Q 230 52 460 74 T 920 74 L 920 110 L 0 110 Z" />
+    </path>
+
+    <path fill="url(#waveGreen)">
+      <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+        values="
+          M 0 84 Q 230 102 460 84 T 920 84 L 920 110 L 0 110 Z;
+          M 0 84 Q 230 64 460 84 T 920 84 L 920 110 L 0 110 Z;
+          M 0 84 Q 230 102 460 84 T 920 84 L 920 110 L 0 110 Z" />
+    </path>
+
+    <text x="460" y="38" text-anchor="middle" class="quote">
+      “Transformando datos complejos y reglas de negocio en software claro, auditable y con impacto real.”
+    </text>
+    <text x="460" y="61" text-anchor="middle" class="meta">
+      ADRIÁN PERUGINI  ·  BACKEND &amp; DATA ENGINEERING  ·  SANTIAGO, CHILE
+    </text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="917" height="107" rx="14" fill="none" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.3"/>
+</svg>

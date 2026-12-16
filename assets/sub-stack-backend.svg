@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 48" width="920" height="48" role="img" aria-label="Lenguajes, Desarrollo Backend &amp; Aplicaciones Móviles - CORE ENGINEERING">
+  <defs>
+    <linearGradient id="subBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#140E28"/>
+      <stop offset="100%" stop-color="#0C141C"/>
+    </linearGradient>
+    <linearGradient id="subSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="subClip">
+      <rect x="1" y="1" width="918" height="46" rx="9"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sub-title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      fill: #F1F5F9;
+      letter-spacing: 0.3px;
+    }
+    .sub-tag {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      fill: #C084FC;
+      letter-spacing: 0.6px;
+    }
+    .chev-1 { animation: pulseChev 1.5s infinite 0s; }
+    .chev-2 { animation: pulseChev 1.5s infinite 0.25s; }
+    .chev-3 { animation: pulseChev 1.5s infinite 0.5s; }
+    @keyframes pulseChev {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#subClip)">
+    <rect x="1" y="1" width="918" height="46" rx="9" fill="url(#subBg)"/>
+
+    <!-- Animated Sequential Neon Chevrons -->
+    <g transform="translate(16, 16)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="0,2 6,8 0,14" stroke="#8B5CF6" class="chev-1"/>
+      <polyline points="8,2 14,8 8,14" stroke="#A855F7" class="chev-2"/>
+      <polyline points="16,2 22,8 16,14" stroke="#39FF14" class="chev-3"/>
+    </g>
+
+    <!-- Subtitle Text -->
+    <text x="50" y="29.5" class="sub-title">Lenguajes, Desarrollo Backend &amp; Aplicaciones Móviles</text>
+
+    <!-- Right-side Animated Status Pill -->
+    <g transform="translate(753, 10)">
+      <rect x="0" y="0" width="151" height="28" rx="14" fill="#201338" stroke="#A855F7" stroke-width="1.1" stroke-opacity="0.85">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="14" r="3.3" fill="#C084FC">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="25" y="18" class="sub-tag">CORE ENGINEERING</text>
+    </g>
+
+    <!-- Gliding Neon Shimmer Underline -->
+    <rect x="1" y="45" width="918" height="2" fill="#8B5CF6" opacity="0.25"/>
+    <rect x="-220" y="45" width="220" height="2" fill="url(#subSweep)">
+      <animate attributeName="x" from="-220" to="920" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="1" y="1" width="918" height="46" rx="9" fill="none" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
