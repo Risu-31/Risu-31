@@ -1,0 +1,1250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 2386" width="900" height="2386" role="img" aria-label="Adrián Perugini - Perfil Profesional Backend, Data Engineering &amp; Applied AI">
+  <defs>
+    <!-- Continuous Full-Canvas Cosmic Gradient -->
+    <linearGradient id="masterBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090514"/>
+      <stop offset="22%" stop-color="#100A24"/>
+      <stop offset="48%" stop-color="#081317"/>
+      <stop offset="74%" stop-color="#110924"/>
+      <stop offset="100%" stop-color="#071312"/>
+    </linearGradient>
+
+    <!-- Animated Neon Flow -->
+    <linearGradient id="neonFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6">
+        <animate attributeName="stop-color" values="#8B5CF6;#A855F7;#39FF14;#8B5CF6" dur="6.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#C084FC">
+        <animate attributeName="stop-color" values="#C084FC;#39FF14;#8B5CF6;#C084FC" dur="6.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#39FF14">
+        <animate attributeName="stop-color" values="#39FF14;#8B5CF6;#00FF88;#39FF14" dur="6.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="gradPurpleGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#39FF14"/>
+    </linearGradient>
+
+    <linearGradient id="laserSpark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39FF14" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#39FF14" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="spinePulseGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#39FF14" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39FF14" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="spinePulsePurple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C084FC" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E9D5FF">
+        <animate attributeName="stop-color" values="#E9D5FF;#A7F3D0;#E9D5FF" dur="5.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#39FF14"/>
+    </linearGradient>
+
+    <!-- Translucent Glass Card Fill -->
+    <linearGradient id="glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18102E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0C181B" stop-opacity="0.68"/>
+    </linearGradient>
+
+    <!-- Living Ambient Nebulae -->
+    <radialGradient id="nebulaPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#6D28D9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39FF14" stop-opacity="0.17"/>
+      <stop offset="60%" stop-color="#00FF88" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Footer Waves -->
+    <linearGradient id="wavePurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#39FF14" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#00FF88" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Subtle Cyber Grid + Intersection Dots -->
+    <pattern id="cyberMesh" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#8B5CF6" stroke-width="0.6" stroke-opacity="0.10"/>
+      <circle cx="0" cy="0" r="1" fill="#39FF14" fill-opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="masterClip">
+      <rect x="0" y="0" width="900" height="2386" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .body-txt { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #CBD5E1; }
+    .body-bold { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12.8px; font-weight: 700; fill: #F8FAFC; }
+    .mono-sm { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-size: 10.8px; font-weight: 600; fill: #A7F3D0; }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .chev1 { animation: pChev 1.5s infinite 0s; }
+    .chev2 { animation: pChev 1.5s infinite 0.25s; }
+    .chev3 { animation: pChev 1.5s infinite 0.5s; }
+    .float-a { animation: floatY 6s ease-in-out infinite; }
+    .float-b { animation: floatY 7.5s ease-in-out infinite reverse; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes pChev { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+  </style>
+
+  <g clip-path="url(#masterClip)">
+    <!-- 1. CONTINUOUS SEAMLESS FULL-BLEED BACKGROUND -->
+    <rect x="0" y="0" width="900" height="2386" fill="url(#masterBg)"/>
+    <rect x="0" y="0" width="900" height="2386" fill="url(#cyberMesh)"/>
+
+    <!-- 2. LIVING DRIFTING AURORA NEBULAE ACROSS THE WHOLE PAGE -->
+    <circle cx="160" cy="130" r="390" fill="url(#nebulaPurple)">
+      <animate attributeName="cx" values="140;260;140" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="120;180;120" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="770" cy="240" r="350" fill="url(#nebulaGreen)">
+      <animate attributeName="cx" values="790;670;790" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="960" r="430" fill="url(#nebulaPurple)">
+      <animate attributeName="cx" values="780;640;780" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="940;1040;940" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="1380" r="410" fill="url(#nebulaGreen)">
+      <animate attributeName="cx" values="130;260;130" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="1960" r="440" fill="url(#nebulaPurple)">
+      <animate attributeName="cx" values="460;600;460" dur="14s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Ambient Floating Cyber Sparks -->
+    <g class="float-a" opacity="0.75">
+      <circle cx="852" cy="370" r="2.2" fill="#39FF14"/>
+      <circle cx="22" cy="740" r="2" fill="#C084FC"/>
+      <circle cx="882" cy="1180" r="2.5" fill="#00FF88"/>
+      <circle cx="18" cy="1620" r="2.2" fill="#A855F7"/>
+      <circle cx="878" cy="2040" r="2.2" fill="#39FF14"/>
+    </g>
+    <g class="float-b" opacity="0.65">
+      <circle cx="878" cy="640" r="2" fill="#A855F7"/>
+      <circle cx="16" cy="1060" r="2.3" fill="#39FF14"/>
+      <circle cx="884" cy="1520" r="2" fill="#C084FC"/>
+      <circle cx="20" cy="1950" r="2.3" fill="#00FF88"/>
+    </g>
+
+    <!-- 3. CONTINUOUS VERTICAL NEON DATA SPINE CONNECTING ALL SECTIONS -->
+    <line x1="32" y1="305" x2="32" y2="2235" stroke="#8B5CF6" stroke-width="2" stroke-opacity="0.26"/>
+    <rect x="30.5" y="305" width="3" height="110" rx="1.5" fill="url(#spinePulseGreen)">
+      <animate attributeName="y" from="290" to="2210" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="30.5" y="305" width="3" height="110" rx="1.5" fill="url(#spinePulsePurple)">
+      <animate attributeName="y" from="290" to="2210" dur="7.5s" begin="3.75s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Top Animated Shimmer Ribbon -->
+    <rect x="0" y="0" width="900" height="3.5" fill="url(#neonFlow)"/>
+
+    <!-- ================================================================= -->
+    <!-- HERO SECTION (y = 0 .. 285)                                       -->
+    <!-- ================================================================= -->
+    <g transform="translate(46, 30)">
+      <!-- Live Status Capsule -->
+      <rect x="0" y="0" width="444" height="27" rx="13.5" fill="#16102A" fill-opacity="0.88" stroke="#8B5CF6" stroke-width="1.1" stroke-opacity="0.65"/>
+      <circle cx="16" cy="13.5" r="5.5" fill="#39FF14" opacity="0.3">
+        <animate attributeName="r" values="3.5;8;3.5" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;0.08;0.55" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="16" cy="13.5" r="3.5" fill="#39FF14"/>
+      <text x="30" y="17.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="11.2" font-weight="700" fill="#E2E8F0" letter-spacing="0.8">DISPONIBLE PARA PRÁCTICA PROFESIONAL · SANTIAGO, CL</text>
+
+      <!-- Main Name -->
+      <text x="0" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="45" font-weight="800" letter-spacing="1.2" fill="url(#nameGrad)">ADRIÁN PERUGINI</text>
+
+      <!-- Dynamic Neon Accent Bar -->
+      <rect x="0" y="95" width="290" height="3.2" rx="1.6" fill="url(#neonFlow)">
+        <animate attributeName="width" values="220;345;220" dur="5.2s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Animated Role Terminal Subtitle -->
+      <text x="0" y="125" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14.8" font-weight="600" fill="#39FF14">
+        <tspan fill="#C084FC">&gt;_ </tspan>Backend Developer · Data Engineering &amp; Analytics · Applied AI<tspan class="cursor" fill="#39FF14"> ▋</tspan>
+      </text>
+
+      <!-- Academic & Financial Differential -->
+      <text x="0" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.8" font-weight="500" fill="#CBD5E1">
+        Ingeniería Civil en Computación e Informática (U. Mayor)  •  Base Financiera &amp; Sistemas ERP (QAD / AUGE)
+      </text>
+
+      <!-- Right-Side Animated Cyber Orbital Emblem -->
+      <g transform="translate(744, 72)">
+        <circle cx="0" cy="0" r="54" fill="none" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="8 6">
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="39" fill="none" stroke="#39FF14" stroke-width="1.3" stroke-opacity="0.45" stroke-dasharray="14 8">
+          <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="12s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="24" fill="#150E2A" stroke="#A855F7" stroke-width="1.2" stroke-opacity="0.7"/>
+        <text x="0" y="5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="800" fill="#39FF14">&lt;/&gt;</text>
+      </g>
+
+      <!-- 4 Integrated Glass Highlight Cards -->
+      <g transform="translate(0, 176)">
+        <g transform="translate(0, 0)">
+          <rect width="196" height="56" rx="11" fill="url(#glassFill)" stroke="#39FF14" stroke-opacity="0.38" stroke-width="1"/>
+          <rect x="0" y="10" width="3.2" height="36" rx="1.6" fill="#39FF14"/>
+          <text x="14" y="22" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="800" fill="#39FF14">3.ER LUGAR NACIONAL</text>
+          <text x="14" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">Samsung Hackathon 2026</text>
+        </g>
+        <g transform="translate(208, 0)">
+          <rect width="196" height="56" rx="11" fill="url(#glassFill)" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1"/>
+          <rect x="0" y="10" width="3.2" height="36" rx="1.6" fill="#C084FC"/>
+          <text x="14" y="22" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="800" fill="#C084FC">FINALISTA PROYECTIA</text>
+          <text x="14" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">DataShield AI · Soho</text>
+        </g>
+        <g transform="translate(416, 0)">
+          <rect width="196" height="56" rx="11" fill="url(#glassFill)" stroke="#00FF88" stroke-opacity="0.38" stroke-width="1"/>
+          <rect x="0" y="10" width="3.2" height="36" rx="1.6" fill="#00FF88"/>
+          <text x="14" y="22" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="800" fill="#00FF88">GOOGLE CERTIFIED</text>
+          <text x="14" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">Especialización Data</text>
+        </g>
+        <g transform="translate(624, 0)">
+          <rect width="196" height="56" rx="11" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.42" stroke-width="1"/>
+          <rect x="0" y="10" width="3.2" height="36" rx="1.6" fill="#8B5CF6"/>
+          <text x="14" y="22" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="800" fill="#C084FC">PERFIL HÍBRIDO</text>
+          <text x="14" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">Software + Finanzas</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Section 01: PERFIL PROFESIONAL -->
+    <g transform="translate(0, 292)">
+      <!-- Spine Node Pulse -->
+      <circle cx="32" cy="22" r="9" fill="#39FF14" opacity="0.22">
+        <animate attributeName="r" values="6;13;6" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0.06;0.45" dur="2.4s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="32" cy="22" r="5" fill="#120B24" stroke="#39FF14" stroke-width="2.2"/>
+      <circle cx="32" cy="22" r="2" fill="#39FF14"/>
+
+      <!-- Horizontal connector from spine -->
+      <line x1="41" y1="22" x2="58" y2="22" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.7"/>
+
+      <!-- Title & Subtitle -->
+      <text x="64" y="21" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="800" fill="#39FF14" letter-spacing="1">[01]</text>
+      <text x="106" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">PERFIL PROFESIONAL</text>
+      <text x="64" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C4B5FD">Ingeniería de Software, Analítica de Datos &amp; Base Financiera Real</text>
+
+      <!-- Animated Gradient Divider Line with Travelling Neon Spark -->
+      <line x1="64" y1="53" x2="866" y2="53" stroke="url(#gradPurpleGreen)" stroke-width="1.4" stroke-opacity="0.45"/>
+      <rect x="64" y="52" width="110" height="2.4" rx="1.2" fill="url(#laserSpark)">
+        <animate attributeName="x" values="64;756;64" dur="6.5s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Right Telemetry Bars -->
+      <g transform="translate(824, 10)">
+        <rect x="0" y="10" width="4" height="14" rx="2" fill="#8B5CF6">
+          <animate attributeName="height" values="7;21;11;7" dur="1.7s" begin="0.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="17;3;13;17" dur="1.7s" begin="0.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="9" y="4" width="4" height="20" rx="2" fill="#A855F7">
+          <animate attributeName="height" values="20;8;23;20" dur="1.4s" begin="0.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="4;16;1;4" dur="1.4s" begin="0.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="18" y="8" width="4" height="16" rx="2" fill="#00FF88">
+          <animate attributeName="height" values="11;23;8;11" dur="1.9s" begin="0.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="13;1;16;13" dur="1.9s" begin="0.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="27" y="3" width="4" height="21" rx="2" fill="#39FF14">
+          <animate attributeName="height" values="21;9;18;21" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="3;15;6;3" dur="1.5s" begin="0.0s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(64, 360)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="392" height="194" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="376" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.2s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Quién Soy &amp; Propuesta</text>
+      
+      <g transform="translate(257, 14)">
+        <rect x="0" y="0" width="119" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">SOFTWARE + ERP</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="376" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.2s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(80, 426)" class="body-txt">
+      <text x="0" y="0">Estudiante de <tspan class="body-bold">Ing. Civil en Computación e Informática</tspan></text>
+      <text x="0" y="20">en la <tspan class="body-bold">Universidad Mayor</tspan>. Integro desarrollo con</text>
+      <text x="0" y="40"><tspan class="body-bold" fill="#39FF14">Python, SQL/PostgreSQL, TypeScript y Flutter</tspan> junto a</text>
+      <text x="0" y="60">experiencia real en <tspan class="body-bold">contabilidad financiera y ERPs</tspan></text>
+      <text x="0" y="80">(<tspan fill="#C4B5FD">QAD y Sistema AUGE</tspan> en la Universidad de Chile),</text>
+      <text x="0" y="100">traduciendo reglas de negocio en sistemas auditables.</text>
+    </g>
+    <g transform="translate(472, 360)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="394" height="194" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="378" y2="0.6" stroke="#39FF14" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.8s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Objetivo &amp; Enfoque</text>
+      
+      <g transform="translate(273, 14)">
+        <rect x="0" y="0" width="105" height="23" rx="11.5" fill="#0D2318" stroke="#39FF14" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#39FF14">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#39FF14" letter-spacing="0.4">OPEN TO WORK</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="378" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#39FF14" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.8s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(488, 426)" class="body-txt">
+      <circle cx="5" cy="-4" r="3" fill="#39FF14"/>
+      <text x="16" y="0"><tspan class="body-bold">Práctica Profesional:</tspan> Disponible para roles de</text>
+      <text x="16" y="19"><tspan class="body-bold" fill="#39FF14">Backend</tspan>, <tspan class="body-bold" fill="#C084FC">Data Engineering</tspan> o <tspan class="body-bold" fill="#00FF88">Data Analytics</tspan>.</text>
+
+      <circle cx="5" cy="43" r="3" fill="#C084FC"/>
+      <text x="16" y="47"><tspan class="body-bold">Arquitectura &amp; Datos:</tspan> Algoritmos explicables,</text>
+      <text x="16" y="66">APIs REST, pipelines ETL limpios y validación SQL.</text>
+
+      <circle cx="5" cy="90" r="3" fill="#39FF14"/>
+      <text x="16" y="94"><tspan class="body-bold">Privacidad &amp; Gobernanza:</tspan> IA aplicada con control</text>
+      <text x="16" y="113">normativo (Ley N° 21.719) y anonimización contable.</text>
+    </g>
+    <!-- Section 02: COMPETENCIAS TÉCNICAS &amp; STACK -->
+    <g transform="translate(0, 576)">
+      <!-- Spine Node Pulse -->
+      <circle cx="32" cy="22" r="9" fill="#39FF14" opacity="0.22">
+        <animate attributeName="r" values="6;13;6" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0.06;0.45" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="32" cy="22" r="5" fill="#120B24" stroke="#39FF14" stroke-width="2.2"/>
+      <circle cx="32" cy="22" r="2" fill="#39FF14"/>
+
+      <!-- Horizontal connector from spine -->
+      <line x1="41" y1="22" x2="58" y2="22" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.7"/>
+
+      <!-- Title & Subtitle -->
+      <text x="64" y="21" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="800" fill="#39FF14" letter-spacing="1">[02]</text>
+      <text x="106" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">COMPETENCIAS TÉCNICAS &amp; STACK</text>
+      <text x="64" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C4B5FD">Lenguajes, Backend, Ingeniería de Datos, Agentes de IA &amp; Sistemas ERP</text>
+
+      <!-- Animated Gradient Divider Line with Travelling Neon Spark -->
+      <line x1="64" y1="53" x2="866" y2="53" stroke="url(#gradPurpleGreen)" stroke-width="1.4" stroke-opacity="0.45"/>
+      <rect x="64" y="52" width="110" height="2.4" rx="1.2" fill="url(#laserSpark)">
+        <animate attributeName="x" values="64;756;64" dur="6.5s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Right Telemetry Bars -->
+      <g transform="translate(824, 10)">
+        <rect x="0" y="10" width="4" height="14" rx="2" fill="#8B5CF6">
+          <animate attributeName="height" values="7;21;11;7" dur="1.7s" begin="0.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="17;3;13;17" dur="1.7s" begin="0.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="9" y="4" width="4" height="20" rx="2" fill="#A855F7">
+          <animate attributeName="height" values="20;8;23;20" dur="1.4s" begin="0.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="4;16;1;4" dur="1.4s" begin="0.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="18" y="8" width="4" height="16" rx="2" fill="#00FF88">
+          <animate attributeName="height" values="11;23;8;11" dur="1.9s" begin="0.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="13;1;16;13" dur="1.9s" begin="0.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="27" y="3" width="4" height="21" rx="2" fill="#39FF14">
+          <animate attributeName="height" values="21;9;18;21" dur="1.5s" begin="0.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="3;15;6;3" dur="1.5s" begin="0.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(64, 644)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="258" height="222" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="242" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.3s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Backend &amp; Mobile</text>
+      
+      <g transform="translate(191, 14)">
+        <rect x="0" y="0" width="51" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.3s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.3s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">CORE</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="242" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.3s" repeatCount="indefinite"/>
+      </line>
+    </g>
+      <g transform="translate(80, 704)">
+        <rect x="0" y="0" width="65" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Python</text>
+      </g>
+      <g transform="translate(152, 704)">
+        <rect x="0" y="0" width="44" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">SQL</text>
+      </g>
+      <g transform="translate(203, 704)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">TypeScript</text>
+      </g>
+      <g transform="translate(80, 734)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">JavaScript</text>
+      </g>
+      <g transform="translate(180, 734)">
+        <rect x="0" y="0" width="72" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Node.js</text>
+      </g>
+      <g transform="translate(80, 764)">
+        <rect x="0" y="0" width="86" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">REST APIs</text>
+      </g>
+      <g transform="translate(173, 764)">
+        <rect x="0" y="0" width="51" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Dart</text>
+      </g>
+      <g transform="translate(231, 764)">
+        <rect x="0" y="0" width="72" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Flutter</text>
+      </g>
+      <g transform="translate(80, 794)">
+        <rect x="0" y="0" width="120" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Kotlin Android</text>
+      </g>
+    <g transform="translate(336, 644)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="258" height="222" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="242" y2="0.6" stroke="#39FF14" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.9s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Datos &amp; Analítica</text>
+      
+      <g transform="translate(191, 14)">
+        <rect x="0" y="0" width="51" height="23" rx="11.5" fill="#0D2318" stroke="#39FF14" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#39FF14">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.9s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#39FF14" letter-spacing="0.4">DATA</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="242" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#39FF14" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.9s" repeatCount="indefinite"/>
+      </line>
+    </g>
+      <g transform="translate(352, 704)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">PostgreSQL</text>
+      </g>
+      <g transform="translate(452, 704)">
+        <rect x="0" y="0" width="58" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">MySQL</text>
+      </g>
+      <g transform="translate(352, 734)">
+        <rect x="0" y="0" width="65" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Pandas</text>
+      </g>
+      <g transform="translate(424, 734)">
+        <rect x="0" y="0" width="58" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">NumPy</text>
+      </g>
+      <g transform="translate(489, 734)">
+        <rect x="0" y="0" width="72" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Tableau</text>
+      </g>
+      <g transform="translate(352, 764)">
+        <rect x="0" y="0" width="113" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Pipelines ETL</text>
+      </g>
+      <g transform="translate(352, 794)">
+        <rect x="0" y="0" width="120" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Limpieza Datos</text>
+      </g>
+      <g transform="translate(352, 824)">
+        <rect x="0" y="0" width="120" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Excel Avanzado</text>
+      </g>
+    <g transform="translate(608, 644)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="258" height="222" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="242" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="1.5s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">IA, Sec &amp; ERPs</text>
+      
+      <g transform="translate(178, 14)">
+        <rect x="0" y="0" width="64" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="1.5s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="1.5s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">AI·ERP</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="242" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="1.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+      <g transform="translate(624, 704)">
+        <rect x="0" y="0" width="106" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Git &amp; GitHub</text>
+      </g>
+      <g transform="translate(737, 704)">
+        <rect x="0" y="0" width="113" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Agentes de IA</text>
+      </g>
+      <g transform="translate(624, 734)">
+        <rect x="0" y="0" width="113" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Gemini Vision</text>
+      </g>
+      <g transform="translate(744, 734)">
+        <rect x="0" y="0" width="79" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Groq LLM</text>
+      </g>
+      <g transform="translate(624, 764)">
+        <rect x="0" y="0" width="113" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Playwright CI</text>
+      </g>
+      <g transform="translate(624, 794)">
+        <rect x="0" y="0" width="120" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Ciberseguridad</text>
+      </g>
+      <g transform="translate(751, 794)">
+        <rect x="0" y="0" width="72" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">ERP QAD</text>
+      </g>
+      <g transform="translate(624, 824)">
+        <rect x="0" y="0" width="106" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Sistema AUGE</text>
+      </g>
+    <!-- Section 03: HACKATHONS &amp; RECONOCIMIENTOS -->
+    <g transform="translate(0, 890)">
+      <!-- Spine Node Pulse -->
+      <circle cx="32" cy="22" r="9" fill="#39FF14" opacity="0.22">
+        <animate attributeName="r" values="6;13;6" dur="2.4s" begin="1.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0.06;0.45" dur="2.4s" begin="1.0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="32" cy="22" r="5" fill="#120B24" stroke="#39FF14" stroke-width="2.2"/>
+      <circle cx="32" cy="22" r="2" fill="#39FF14"/>
+
+      <!-- Horizontal connector from spine -->
+      <line x1="41" y1="22" x2="58" y2="22" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.7"/>
+
+      <!-- Title & Subtitle -->
+      <text x="64" y="21" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="800" fill="#39FF14" letter-spacing="1">[03]</text>
+      <text x="106" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">HACKATHONS &amp; RECONOCIMIENTOS</text>
+      <text x="64" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C4B5FD">Soluciones Premiadas de Empleabilidad e Inclusión Digital Construidas Bajo Presión</text>
+
+      <!-- Animated Gradient Divider Line with Travelling Neon Spark -->
+      <line x1="64" y1="53" x2="866" y2="53" stroke="url(#gradPurpleGreen)" stroke-width="1.4" stroke-opacity="0.45"/>
+      <rect x="64" y="52" width="110" height="2.4" rx="1.2" fill="url(#laserSpark)">
+        <animate attributeName="x" values="64;756;64" dur="6.5s" begin="1.0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Right Telemetry Bars -->
+      <g transform="translate(824, 10)">
+        <rect x="0" y="10" width="4" height="14" rx="2" fill="#8B5CF6">
+          <animate attributeName="height" values="7;21;11;7" dur="1.7s" begin="1.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="17;3;13;17" dur="1.7s" begin="1.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="9" y="4" width="4" height="20" rx="2" fill="#A855F7">
+          <animate attributeName="height" values="20;8;23;20" dur="1.4s" begin="1.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="4;16;1;4" dur="1.4s" begin="1.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="18" y="8" width="4" height="16" rx="2" fill="#00FF88">
+          <animate attributeName="height" values="11;23;8;11" dur="1.9s" begin="1.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="13;1;16;13" dur="1.9s" begin="1.0s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="27" y="3" width="4" height="21" rx="2" fill="#39FF14">
+          <animate attributeName="height" values="21;9;18;21" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="3;15;6;3" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(64, 958)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="802" height="188" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="786" y2="0.6" stroke="#39FF14" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.4s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">PegaPyme · Hackathon Samsung Innovation Campus Chile (2026)</text>
+      
+      <g transform="translate(599, 14)">
+        <rect x="0" y="0" width="187" height="23" rx="11.5" fill="#0D2318" stroke="#39FF14" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#39FF14">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#39FF14" letter-spacing="0.4">3.ER LUGAR · COLABORADOR</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="786" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#39FF14" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.4s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(80, 1022)" class="body-txt">
+      <circle cx="5" cy="-4" r="3" fill="#39FF14"/>
+      <text x="16" y="0"><tspan class="body-bold">Solución:</tspan> Plataforma que conecta talento joven en búsqueda de su primer empleo (validando experiencias</text>
+      <text x="16" y="19">no formales) con PYMES sin selección formal, vía rankings explicables, brechas, derivación a OMIL y WhatsApp.</text>
+
+      <circle cx="5" cy="41" r="3" fill="#C084FC"/>
+      <text x="16" y="45"><tspan class="body-bold">Mi Rol (Motor de Datos):</tspan> Implementé un <tspan class="body-bold" fill="#39FF14">algoritmo de matching determinista y auditable en TypeScript</tspan></text>
+      <text x="16" y="64">con NLP en español (extracción de habilidades por alias + scoring ponderado 4D) y simulador de aprendizaje.</text>
+    </g>
+      <g transform="translate(80, 1108)">
+        <rect x="0" y="0" width="134" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">TypeScript 98.4%</text>
+      </g>
+      <g transform="translate(221, 1108)">
+        <rect x="0" y="0" width="79" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">React 19</text>
+      </g>
+      <g transform="translate(307, 1108)">
+        <rect x="0" y="0" width="99" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Expo SDK 58</text>
+      </g>
+      <g transform="translate(413, 1108)">
+        <rect x="0" y="0" width="189" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Matching Determinista 4D</text>
+      </g>
+      <g transform="translate(609, 1108)">
+        <rect x="0" y="0" width="217" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Cornifex16/Samsung-Hackaton-</text>
+      </g>
+    <g transform="translate(64, 1162)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="802" height="196" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="786" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="1.1s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">FAMIL-IA · Hackathon Universidad Mayor (TertulIA 2026)</text>
+      
+      <g transform="translate(558, 14)">
+        <rect x="0" y="0" width="228" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="1.1s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="1.1s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">PWA + ANDROID IA · COLABORADOR</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="786" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="1.1s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(80, 1226)" class="body-txt">
+      <circle cx="5" cy="-4" r="3" fill="#C084FC"/>
+      <text x="16" y="0"><tspan class="body-bold">Solución:</tspan> Asistente paso a paso para compras online seguras de personas mayores (sin comprar por ellas) con</text>
+      <text x="16" y="19">voz chilena (<tspan class="body-bold">Piper TTS</tspan>), escudo antifraude, pausa en pagos, enmascaramiento sensible y <tspan class="body-bold" fill="#39FF14">WCAG 2.2 AA</tspan>.</text>
+
+      <circle cx="5" cy="41" r="3" fill="#39FF14"/>
+      <text x="16" y="45"><tspan class="body-bold">Arquitectura Dual e IA:</tspan> <tspan class="body-bold">PWA offline</tspan> (JS puro) + <tspan class="body-bold" fill="#C084FC">Android nativo (Kotlin AccessibilityService)</tspan> sobre</text>
+      <text x="16" y="64">Mercado Libre, orquestando reglas locales con funciones serverless en <tspan class="body-bold">Vercel (Node.js)</tspan>, <tspan class="body-bold">Gemini Vision</tspan> y <tspan class="body-bold">Groq</tspan>.</text>
+    </g>
+      <g transform="translate(80, 1318)">
+        <rect x="0" y="0" width="148" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Kotlin Android 47%</text>
+      </g>
+      <g transform="translate(235, 1318)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">JS PWA 44%</text>
+      </g>
+      <g transform="translate(335, 1318)">
+        <rect x="0" y="0" width="162" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Gemini Vision + Groq</text>
+      </g>
+      <g transform="translate(504, 1318)">
+        <rect x="0" y="0" width="120" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Playwright E2E</text>
+      </g>
+      <g transform="translate(631, 1318)">
+        <rect x="0" y="0" width="217" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Sxnr/Famili-IA + Demo Vercel</text>
+      </g>
+    <!-- Section 04: PROYECTOS &amp; COLABORACIONES -->
+    <g transform="translate(0, 1378)">
+      <!-- Spine Node Pulse -->
+      <circle cx="32" cy="22" r="9" fill="#39FF14" opacity="0.22">
+        <animate attributeName="r" values="6;13;6" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0.06;0.45" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="32" cy="22" r="5" fill="#120B24" stroke="#39FF14" stroke-width="2.2"/>
+      <circle cx="32" cy="22" r="2" fill="#39FF14"/>
+
+      <!-- Horizontal connector from spine -->
+      <line x1="41" y1="22" x2="58" y2="22" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.7"/>
+
+      <!-- Title & Subtitle -->
+      <text x="64" y="21" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="800" fill="#39FF14" letter-spacing="1">[04]</text>
+      <text x="106" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">PROYECTOS &amp; COLABORACIONES</text>
+      <text x="64" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C4B5FD">Auditoría Normativa con IA, Diagnóstico Móvil OBD-II &amp; Analítica Financiera</text>
+
+      <!-- Animated Gradient Divider Line with Travelling Neon Spark -->
+      <line x1="64" y1="53" x2="866" y2="53" stroke="url(#gradPurpleGreen)" stroke-width="1.4" stroke-opacity="0.45"/>
+      <rect x="64" y="52" width="110" height="2.4" rx="1.2" fill="url(#laserSpark)">
+        <animate attributeName="x" values="64;756;64" dur="6.5s" begin="1.4s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Right Telemetry Bars -->
+      <g transform="translate(824, 10)">
+        <rect x="0" y="10" width="4" height="14" rx="2" fill="#8B5CF6">
+          <animate attributeName="height" values="7;21;11;7" dur="1.7s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="17;3;13;17" dur="1.7s" begin="1.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="9" y="4" width="4" height="20" rx="2" fill="#A855F7">
+          <animate attributeName="height" values="20;8;23;20" dur="1.4s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="4;16;1;4" dur="1.4s" begin="1.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="18" y="8" width="4" height="16" rx="2" fill="#00FF88">
+          <animate attributeName="height" values="11;23;8;11" dur="1.9s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="13;1;16;13" dur="1.9s" begin="1.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="27" y="3" width="4" height="21" rx="2" fill="#39FF14">
+          <animate attributeName="height" values="21;9;18;21" dur="1.5s" begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="3;15;6;3" dur="1.5s" begin="1.4s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(64, 1446)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="393" height="180" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="377" y2="0.6" stroke="#39FF14" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.2s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">DataShield AI · ProyectIA</text>
+      
+      <g transform="translate(272, 14)">
+        <rect x="0" y="0" width="105" height="23" rx="11.5" fill="#0D2318" stroke="#39FF14" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#39FF14">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#39FF14" letter-spacing="0.4">FINALISTA IA</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="377" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#39FF14" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.2s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(80, 1509)" class="body-txt">
+      <text x="0" y="0"><tspan class="body-bold" fill="#39FF14">Finalista ProyectIA (Soho HumanTech) · 10/2026</tspan></text>
+      <text x="0" y="20">Plataforma colaborativa (<tspan class="mono-sm">VinJimbo97/JVA-</tspan>) en</text>
+      <text x="0" y="39">desarrollo activo para evaluar con IA el cumplimiento</text>
+      <text x="0" y="58">de la <tspan class="body-bold">Ley N° 21.719 de Datos Personales</tspan> en PYMES.</text>
+    </g>
+      <g transform="translate(80, 1588)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Agentes IA</text>
+      </g>
+      <g transform="translate(180, 1588)">
+        <rect x="0" y="0" width="113" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Ley N° 21.719</text>
+      </g>
+      <g transform="translate(300, 1588)">
+        <rect x="0" y="0" width="99" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Colaborador</text>
+      </g>
+    <g transform="translate(473, 1446)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="393" height="180" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="377" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.7s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Repuestos Exactos · OBD-II</text>
+      
+      <g transform="translate(265, 14)">
+        <rect x="0" y="0" width="112" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.7s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">FLUTTER + SQL</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="377" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.7s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(489, 1509)" class="body-txt">
+      <text x="0" y="0"><tspan class="body-bold" fill="#C084FC">Proyecto Independiente · 08/2026</tspan></text>
+      <text x="0" y="20">App móvil en <tspan class="body-bold">Dart / Flutter</tspan> con base de datos</text>
+      <text x="0" y="39"><tspan class="body-bold">PostgreSQL</tspan>, diagnóstico vehicular OBD-II, consumo</text>
+      <text x="0" y="58">de <tspan class="body-bold">API REST de Mercado Libre</tspan> y optimización con IA.</text>
+    </g>
+      <g transform="translate(489, 1588)">
+        <rect x="0" y="0" width="120" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Dart / Flutter</text>
+      </g>
+      <g transform="translate(616, 1588)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">PostgreSQL</text>
+      </g>
+      <g transform="translate(716, 1588)">
+        <rect x="0" y="0" width="79" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">REST API</text>
+      </g>
+    <g transform="translate(64, 1638)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="393" height="180" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="377" y2="0.6" stroke="#39FF14" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="1.2s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">FinGuard Analytics</text>
+      
+      <g transform="translate(279, 14)">
+        <rect x="0" y="0" width="98" height="23" rx="11.5" fill="#0D2318" stroke="#39FF14" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="1.2s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#39FF14">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#39FF14" letter-spacing="0.4">PYTHON + BI</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="377" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#39FF14" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(80, 1701)" class="body-txt">
+      <text x="0" y="0"><tspan class="body-bold" fill="#00FF88">Proyecto Propio · 07/2026</tspan></text>
+      <text x="0" y="20">Pipeline en <tspan class="body-bold">Python (Pandas / NumPy)</tspan> y <tspan class="body-bold">SQL</tspan> para</text>
+      <text x="0" y="39">limpieza, validación contable, controles de integridad</text>
+      <text x="0" y="58">y anonimización conectado a tableros en <tspan class="body-bold">Tableau</tspan>.</text>
+    </g>
+      <g transform="translate(80, 1780)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Python ETL</text>
+      </g>
+      <g transform="translate(180, 1780)">
+        <rect x="0" y="0" width="44" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">SQL</text>
+      </g>
+      <g transform="translate(231, 1780)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Tableau BI</text>
+      </g>
+    <g transform="translate(473, 1638)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="393" height="180" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="377" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="1.7s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Soluciones de Exercism</text>
+      
+      <g transform="translate(285, 14)">
+        <rect x="0" y="0" width="92" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="1.7s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="1.7s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">JS · AUTOR</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="377" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="1.7s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(489, 1701)" class="body-txt">
+      <text x="0" y="0"><tspan class="body-bold" fill="#C084FC">Entrenamiento Continuo · 2026</tspan></text>
+      <text x="0" y="20">Repositorio público (<tspan class="mono-sm">Soluciones-de-exercism</tspan>)</text>
+      <text x="0" y="39">enfocado en estructuras de datos, patrones</text>
+      <text x="0" y="58">funcionales, lógica algorítmica y código limpio.</text>
+    </g>
+      <g transform="translate(489, 1780)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">JavaScript</text>
+      </g>
+      <g transform="translate(589, 1780)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#0D1E19" fill-opacity="0.88" stroke="#39FF14" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#39FF14"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Algoritmos</text>
+      </g>
+      <g transform="translate(689, 1780)">
+        <rect x="0" y="0" width="93" height="23" rx="6.5" fill="#18102E" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.48" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.4" fill="#C084FC"/>
+        <text x="18" y="15.3" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.6" font-weight="600" fill="#E2E8F0">Clean Code</text>
+      </g>
+    <!-- Section 05: TRAYECTORIA, EDUCACIÓN &amp; CERTIFICACIONES -->
+    <g transform="translate(0, 1836)">
+      <!-- Spine Node Pulse -->
+      <circle cx="32" cy="22" r="9" fill="#39FF14" opacity="0.22">
+        <animate attributeName="r" values="6;13;6" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.45;0.06;0.45" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="32" cy="22" r="5" fill="#120B24" stroke="#39FF14" stroke-width="2.2"/>
+      <circle cx="32" cy="22" r="2" fill="#39FF14"/>
+
+      <!-- Horizontal connector from spine -->
+      <line x1="41" y1="22" x2="58" y2="22" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.7"/>
+
+      <!-- Title & Subtitle -->
+      <text x="64" y="21" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="800" fill="#39FF14" letter-spacing="1">[05]</text>
+      <text x="106" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">TRAYECTORIA, EDUCACIÓN &amp; CERTIFICACIONES</text>
+      <text x="64" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C4B5FD">Experiencia en Universidad de Chile, Ingeniería Civil Informática &amp; Credenciales</text>
+
+      <!-- Animated Gradient Divider Line with Travelling Neon Spark -->
+      <line x1="64" y1="53" x2="866" y2="53" stroke="url(#gradPurpleGreen)" stroke-width="1.4" stroke-opacity="0.45"/>
+      <rect x="64" y="52" width="110" height="2.4" rx="1.2" fill="url(#laserSpark)">
+        <animate attributeName="x" values="64;756;64" dur="6.5s" begin="1.8s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Right Telemetry Bars -->
+      <g transform="translate(824, 10)">
+        <rect x="0" y="10" width="4" height="14" rx="2" fill="#8B5CF6">
+          <animate attributeName="height" values="7;21;11;7" dur="1.7s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="17;3;13;17" dur="1.7s" begin="1.8s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="9" y="4" width="4" height="20" rx="2" fill="#A855F7">
+          <animate attributeName="height" values="20;8;23;20" dur="1.4s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="4;16;1;4" dur="1.4s" begin="1.8s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="18" y="8" width="4" height="16" rx="2" fill="#00FF88">
+          <animate attributeName="height" values="11;23;8;11" dur="1.9s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="13;1;16;13" dur="1.9s" begin="1.8s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="27" y="3" width="4" height="21" rx="2" fill="#39FF14">
+          <animate attributeName="height" values="21;9;18;21" dur="1.5s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="3;15;6;3" dur="1.5s" begin="1.8s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+    <g transform="translate(64, 1904)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="393" height="332" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="377" y2="0.6" stroke="#A855F7" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="0.5s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Experiencia &amp; Formación</text>
+      
+      <g transform="translate(279, 14)">
+        <rect x="0" y="0" width="98" height="23" rx="11.5" fill="#1E1236" stroke="#A855F7" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="0.5s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#C084FC">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#C084FC" letter-spacing="0.4">TRAYECTORIA</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="377" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#C084FC" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="0.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(84, 1972)">
+      <!-- Internal Timeline Line -->
+      <line x1="7" y1="6" x2="7" y2="232" stroke="#8B5CF6" stroke-width="1.6" stroke-opacity="0.45"/>
+
+      <!-- Item 1: U. de Chile -->
+      <circle cx="7" cy="6" r="4.5" fill="#39FF14"/>
+      <text x="22" y="10" class="body-bold" fill="#39FF14">Universidad de Chile · Fac. Cs. Agronómicas</text>
+      <text x="22" y="27" class="mono-sm">Administrativo de Activos  ·  07/2023 – 01/2024</text>
+      <text x="22" y="46" class="body-txt">Control de inventario y gastos en <tspan class="body-bold">Sistema AUGE</tspan>.</text>
+      <text x="22" y="64" class="body-txt">Contabilidad financiera, libro mayor, flujo de</text>
+      <text x="22" y="82" class="body-txt">efectivo, cuentas por cobrar/pagar y <tspan class="body-bold">ERP QAD</tspan>.</text>
+
+      <!-- Item 2: U. Mayor -->
+      <circle cx="7" cy="118" r="4.5" fill="#C084FC"/>
+      <text x="22" y="122" class="body-bold">Universidad Mayor · Santiago, Chile</text>
+      <text x="22" y="139" class="mono-sm">Ing. Civil en Computación e Informática · 2024 – Hoy</text>
+      <text x="22" y="158" class="body-txt">Formación en ingeniería de software, bases de</text>
+      <text x="22" y="176" class="body-txt">datos relacionales, arquitectura y ciencia de datos.</text>
+
+      <!-- Item 3: Liceo Técnico -->
+      <circle cx="7" cy="210" r="4.5" fill="#00FF88"/>
+      <text x="22" y="214" class="body-bold">Liceo Rigoberto Fontt Izquierdo · Colina</text>
+      <text x="22" y="231" class="mono-sm">Técnico Medio en Contabilidad  ·  2019 – 2022</text>
+    </g>
+    <g transform="translate(473, 1904)">
+      <!-- Translucent Glass Surface -->
+      <rect x="0" y="0" width="393" height="332" rx="14" fill="url(#glassFill)" stroke="#8B5CF6" stroke-opacity="0.28" stroke-width="1.1"/>
+      <!-- Subtle Top Accent Glow -->
+      <line x1="16" y1="0.6" x2="377" y2="0.6" stroke="#39FF14" stroke-width="1.5" stroke-opacity="0.55">
+        <animate attributeName="stroke-opacity" values="0.25;0.8;0.25" dur="3.5s" begin="1.0s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Animated Chevrons + Subtitle -->
+      <g transform="translate(16, 19)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="0,1 5,6 0,11" stroke="#8B5CF6" class="chev1"/>
+        <polyline points="7,1 12,6 7,11" stroke="#A855F7" class="chev2"/>
+        <polyline points="14,1 19,6 14,11" stroke="#39FF14" class="chev3"/>
+      </g>
+      <text x="44" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.8" font-weight="700" fill="#F8FAFC" letter-spacing="0.2">Certificaciones Oficiales</text>
+      
+      <g transform="translate(279, 14)">
+        <rect x="0" y="0" width="98" height="23" rx="11.5" fill="#0D2318" stroke="#39FF14" stroke-width="1" stroke-opacity="0.75">
+          <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="2.8s" begin="1.0s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="11" cy="11.5" r="2.8" fill="#39FF14">
+          <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="1.0s" repeatCount="indefinite"/>
+        </circle>
+        <text x="20" y="15.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="9.8" font-weight="700" fill="#39FF14" letter-spacing="0.4">VERIFICADAS</text>
+      </g>
+
+      <!-- Animated Subtle Header Divider -->
+      <line x1="16" y1="45" x2="377" y2="45" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="16" y1="45" x2="96" y2="45" stroke="#39FF14" stroke-opacity="0.75" stroke-width="1.6">
+        <animate attributeName="x2" values="75;145;75" dur="4.2s" begin="1.0s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g transform="translate(489, 1964)">
+      <rect x="0" y="0" width="361" height="54" rx="9" fill="#110B22" fill-opacity="0.65" stroke="#39FF14" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="0" y="9" width="3.2" height="36" rx="1.6" fill="#39FF14"/>
+      <text x="14" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F8FAFC">Google · Especialización Análisis de Datos</text>
+      <text x="14" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">SQL, Tableau, Limpieza y Análisis · 07–09/2026</text>
+    </g>
+    <g transform="translate(489, 2029)">
+      <rect x="0" y="0" width="361" height="54" rx="9" fill="#110B22" fill-opacity="0.65" stroke="#C084FC" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="0" y="9" width="3.2" height="36" rx="1.6" fill="#C084FC"/>
+      <text x="14" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F8FAFC">DataCamp · Python Intermedio &amp; Intro</text>
+      <text x="14" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Python, NumPy, Análisis de Datos · 04–05/2026</text>
+    </g>
+    <g transform="translate(489, 2094)">
+      <rect x="0" y="0" width="361" height="54" rx="9" fill="#110B22" fill-opacity="0.65" stroke="#00FF88" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="0" y="9" width="3.2" height="36" rx="1.6" fill="#00FF88"/>
+      <text x="14" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F8FAFC">Santander Open Academy · MTA Python</text>
+      <text x="14" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">ID: 0A-2025-0721001442454 · 07/2025</text>
+    </g>
+    <g transform="translate(489, 2159)">
+      <rect x="0" y="0" width="361" height="54" rx="9" fill="#110B22" fill-opacity="0.65" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="0" y="9" width="3.2" height="36" rx="1.6" fill="#A855F7"/>
+      <text x="14" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" font-weight="700" fill="#F8FAFC">Cisco Networking Academy · Cybersecurity</text>
+      <text x="14" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="500" fill="#CBD5E1">Introduction to Cybersecurity · 05/2024</text>
+    </g>
+    <!-- Seamless Integrated Animated Neon Waves Footer -->
+    <g transform="translate(0, 2261)">
+      <path d="M 0 65 Q 225 40 450 65 T 900 65 L 900 125 L 0 125 Z" fill="url(#wavePurple)">
+        <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+          values="
+            M 0 65 Q 225 40 450 65 T 900 65 L 900 125 L 0 125 Z;
+            M 0 65 Q 225 90 450 65 T 900 65 L 900 125 L 0 125 Z;
+            M 0 65 Q 225 40 450 65 T 900 65 L 900 125 L 0 125 Z"/>
+      </path>
+      <path d="M 0 78 Q 225 98 450 78 T 900 78 L 900 125 L 0 125 Z" fill="url(#waveGreen)">
+        <animate attributeName="d" dur="5.8s" repeatCount="indefinite"
+          values="
+            M 0 78 Q 225 98 450 78 T 900 78 L 900 125 L 0 125 Z;
+            M 0 78 Q 225 56 450 78 T 900 78 L 900 125 L 0 125 Z;
+            M 0 78 Q 225 98 450 78 T 900 78 L 900 125 L 0 125 Z"/>
+      </path>
+
+      <text x="450" y="36" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.8" font-weight="600" fill="#F1F5F9">
+        “Transformando datos complejos y reglas de negocio en software claro, auditable y con impacto real.”
+      </text>
+      <text x="450" y="60" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#39FF14" letter-spacing="0.9">
+        ADRIÁN PERUGINI  ·  BACKEND, DATA ENGINEERING &amp; APPLIED AI  ·  ↓ ENLACES INTERACTIVOS ABAJO ↓
+      </text>
+    </g>
+
+    <!-- Bottom Shimmer Accent -->
+    <rect x="0" y="2383" width="900" height="3" fill="url(#neonFlow)" opacity="0.85"/>
+  </g>
+
+  <!-- Subtle Soft Outer Glass Rim (no harsh neon sticker border!) -->
+  <rect x="0.75" y="0.75" width="898.5" height="2384.5" rx="22" fill="none" stroke="#8B5CF6" stroke-opacity="0.32" stroke-width="1.5"/>
+</svg>
