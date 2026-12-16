@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="28" viewBox="0 0 160 28" role="img" aria-label="AI: Groq Inference">
+  <defs>
+    <clipPath id="c">
+      <rect x="0.5" y="0.5" width="159" height="27" rx="6"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="32" height="28" fill="#00FF88"/>
+    <rect x="32" y="0" width="128" height="28" fill="#120D22"/>
+    <text x="16.0" y="18" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#06120D">AI</text>
+    <text x="96.0" y="18.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F1F5F9">Groq Inference</text>
+  </g>
+  <rect x="0.5" y="0.5" width="159" height="27" rx="6" fill="none" stroke="#39FF14" stroke-opacity="0.55" stroke-width="1"/>
+</svg>

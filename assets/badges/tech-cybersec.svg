@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="267" height="28" viewBox="0 0 267 28" role="img" aria-label="SEC: Ciberseguridad &amp; Ley 21.719">
+  <defs>
+    <clipPath id="c">
+      <rect x="0.5" y="0.5" width="266" height="27" rx="6"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="40" height="28" fill="#8B5CF6"/>
+    <rect x="40" y="0" width="227" height="28" fill="#120D22"/>
+    <text x="20.0" y="18" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">SEC</text>
+    <text x="153.5" y="18.2" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F1F5F9">Ciberseguridad &amp; Ley 21.719</text>
+  </g>
+  <rect x="0.5" y="0.5" width="266" height="27" rx="6" fill="none" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1"/>
+</svg>

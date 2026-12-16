@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="34" viewBox="0 0 340 34" role="img" aria-label="EMAIL · adrian.perugini.jobs@gmail.com">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E1F1A"/>
+      <stop offset="100%" stop-color="#120D24"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="338" height="32" rx="8" fill="url(#g)" stroke="#39FF14" stroke-width="1.2" stroke-opacity="0.8">
+    <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="17" cy="17.0" r="3.6" fill="#39FF14">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="21.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC" letter-spacing="0.4">EMAIL · adrian.perugini.jobs@gmail.com</text>
+</svg>
